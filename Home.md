@@ -6,4 +6,4 @@ While it is to some degree built upon the pedigree of **OpenLabyrinth** v3, the 
 
 Funding for the development and maintenance of OLab4 comes from research grants and contributions from a number of education institutions. 
 
-Further information is available at [http://openlabyrinth.ca](http://openlabyrinth.ca) and [http://olab.ca](http://olab.ca)
+Further information is available at [http://olab.ca](http://olab.ca) and [http://openlabyrinth.ca](http://openlabyrinth.ca) 
